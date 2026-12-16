@@ -1,0 +1,2 @@
+# Legacy A14 workbooks only. The common CLI and evaluation use the standard library.
+xlrd>=2.0,<3

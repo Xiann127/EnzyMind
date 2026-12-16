@@ -1,0 +1,19 @@
+# Local Benchmark 1 input data
+/A[0-9][0-9]_*/
+/B[0-9][0-9]_*/
+/Goldman_shared/
+/*.tsv
+
+# Generated runs and model assets
+/runs/
+/results/
+/artifacts/
+/models/
+__pycache__/
+*.py[cod]
+.venv/
+/models.local.json
+/references.local.csv
+/features.local.csv
+/features.local/
+/.deps/

@@ -1,0 +1,37 @@
+{
+  "dataset": "phosphatase",
+  "model": "catpred",
+  "origin": "new_inference",
+  "table_sha256": "db4ef1185689320f466c118254665e7cd255a892d2c30608d80c4d912184a895",
+  "prediction_sha256": {
+    "predictions": "d389788975606a3d9c0b6f280302e30531bd1a9b952064ccdb78c3a1963c0312"
+  },
+  "prediction_endpoint": "kcat",
+  "prediction_unit": "s^-1",
+  "evaluation_score": "log10(kcat in s^-1)",
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "kcat_proxy",
+      "unit": "unique_sequence_substrate",
+      "n_raw_rows": 26878,
+      "n_scored_rows": 26878,
+      "row_coverage": 1.0,
+      "n_raw": 26878,
+      "n_scored": 26878,
+      "coverage": 1.0,
+      "n_positive": 4120,
+      "n_negative": 22758,
+      "prevalence": 0.15328521467371084,
+      "ap": 0.21169228084693545,
+      "auroc": 0.567175375009492,
+      "hit_at_1": 0.7086092715231788,
+      "hit_at_3": 0.7682119205298014,
+      "hit_at_5": 0.7748344370860927,
+      "hit_at_10": 0.8211920529801324,
+      "ndcg_at_10": 0.3326622514472691,
+      "mixed_query_groups_scored": 151,
+      "mixed_query_groups_raw": 151
+    }
+  }
+}

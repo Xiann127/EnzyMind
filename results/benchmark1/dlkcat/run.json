@@ -1,0 +1,11 @@
+{
+  "model": "dlkcat",
+  "recipe": "official_radius2_ngram3",
+  "observations_sha256": "e92b4a9889ddeac87096346d59648882c37999157ab5847a6a7199f638250606",
+  "inputs_sha256": "0df5c51cff2ad6d7be8da2f4721b32e7f69cac7a99f38545f1c5645ae4704aad",
+  "mapping_sha256": "5e8aeddd14604f2a33cf7ab167e10c0bec87d422a7aef8b2941e8867f763a7dd",
+  "model_assets": "public_models",
+  "n_unique_inputs": 73171,
+  "config_sha256": "f1d3a06a20b41498d01499df3850ac6d675b18d66f2e38e10dd5310e2c7d45ee",
+  "predictions_sha256": "52ca5292b836b9003cf8c9736c2aef07aec91018f6c881bf0874586ea2b2cc1c"
+}

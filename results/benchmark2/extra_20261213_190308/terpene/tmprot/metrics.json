@@ -1,0 +1,31 @@
+{
+  "dataset": "terpene",
+  "model": "tmprot",
+  "origin": "new_inference",
+  "table_sha256": "22fec4ce2c61a072a3eda0447dc88378a7a933591cb80cdc0756aa81a38bdc21",
+  "prediction_sha256": {
+    "predictions": "9bc256cc45a529250ae212a525a3bf857abdcf08d2b09d9aa10234e3fdaca084"
+  },
+  "prediction_endpoint": "tm",
+  "prediction_unit": "degC",
+  "evaluation_score": null,
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "coverage_only",
+      "label_status": "NO_NATIVE_EXPERIMENTAL_LABELS",
+      "n_raw_rows": 100556,
+      "n_predicted_rows": 100556,
+      "n_unique_sequences": 1081,
+      "n_unique_eligible": 1081,
+      "n_unique_predicted": 1081,
+      "row_coverage": 1.0,
+      "sequence_coverage": 1.0,
+      "ap": null,
+      "auroc": null,
+      "r2": null,
+      "mae": null,
+      "rmse": null
+    }
+  }
+}

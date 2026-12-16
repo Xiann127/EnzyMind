@@ -1,0 +1,12 @@
+{
+  "model": "ezspecificity",
+  "recipe": "zenodo_v6_checkpoint_v2",
+  "observations_sha256": "e92b4a9889ddeac87096346d59648882c37999157ab5847a6a7199f638250606",
+  "inputs_sha256": "c42f34d8130287e60ed6fd8e849a68a3ff9f2718718d201209623a5dff5fae42",
+  "mapping_sha256": "ff384423585bfa3f51a536177930c97570c5d9d44b3e84321519191557d3c5ab",
+  "model_assets": "public_models",
+  "n_unique_inputs": 367,
+  "feature_manifest_sha256": "707cd6913d2d889069500d31362ef3fe72c3bbc2ab10d05503170f54cce8f2cf",
+  "config_sha256": "d84aeb57298fbee6cea2c532f3a05bcfbac72b75e906f36246e741d6fd5c48f1",
+  "predictions_sha256": "73286a31d92587cd06c1b2ec8c91167e914a987b353edb54f137f457d9c5cd23"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "unikp",
+  "recipe": "released_extra_trees",
+  "observations_sha256": "e92b4a9889ddeac87096346d59648882c37999157ab5847a6a7199f638250606",
+  "inputs_sha256": "d8919d226ec65f4835a2fda55fd089520f197bf4989ec08ffbce9047c54d6f5a",
+  "mapping_sha256": "ef9997c273c1c283eb98ec542609a7a47cc7b0882756e081fb07ed48d272843b",
+  "model_assets": "public_models",
+  "n_unique_inputs": 73252,
+  "config_sha256": "f1d3a06a20b41498d01499df3850ac6d675b18d66f2e38e10dd5310e2c7d45ee",
+  "predictions_sha256": "6606a2a00c6e731eb2142be2ecb0758dc59b2488d826ac9b9ba2ce2fdba4927a"
+}

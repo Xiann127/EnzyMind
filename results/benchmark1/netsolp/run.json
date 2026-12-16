@@ -1,0 +1,11 @@
+{
+  "model": "netsolp",
+  "recipe": "esm1b_solubility_five_fold",
+  "observations_sha256": "e92b4a9889ddeac87096346d59648882c37999157ab5847a6a7199f638250606",
+  "inputs_sha256": "4df1145ac552678d0bb0cbfb42607a38d3b9823d954e90fa9f5a05dfbae36534",
+  "mapping_sha256": "78fe897b1cfbee87fa2a8e5fa68653a4532580bc387b6f74ddb36c6ab5d18182",
+  "model_assets": "public_models",
+  "n_unique_inputs": 146,
+  "config_sha256": "f1d3a06a20b41498d01499df3850ac6d675b18d66f2e38e10dd5310e2c7d45ee",
+  "predictions_sha256": "030e6e5e30717c52c785abb9c7dd52e58deebe3076eeeb9f5d56b64729d5016f"
+}

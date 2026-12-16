@@ -1,0 +1,11 @@
+{
+  "model": "tmprot",
+  "recipe": "esm2_lora_seed42",
+  "observations_sha256": "e92b4a9889ddeac87096346d59648882c37999157ab5847a6a7199f638250606",
+  "inputs_sha256": "9438b7f9595acff38b5303c7e6184a28f9cd49c02fdd80c56d27e4ebf8f7a8d7",
+  "mapping_sha256": "aa648bf5fa8b2652078ee0f068b0a1df9acd3f787949d6ce421796ad00c1edac",
+  "model_assets": "public_models",
+  "n_unique_inputs": 2150,
+  "config_sha256": "f1d3a06a20b41498d01499df3850ac6d675b18d66f2e38e10dd5310e2c7d45ee",
+  "predictions_sha256": "e83df944d381b475c1cc99cedf5834ef9e3e5fbae62072601b22e4b6a10de237"
+}

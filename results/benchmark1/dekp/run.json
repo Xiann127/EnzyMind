@@ -1,0 +1,12 @@
+{
+  "model": "dekp",
+  "recipe": "seed3407_best_et_latent",
+  "observations_sha256": "e92b4a9889ddeac87096346d59648882c37999157ab5847a6a7199f638250606",
+  "inputs_sha256": "887da33d7520a88588fc87534fdc5013252adcefcbf9e69c090ac41a85e90b1e",
+  "mapping_sha256": "c23e72ddc1f330a52153de557d1d490e658a4a591bfd9832dbdc028c68021a44",
+  "model_assets": "public_models",
+  "n_unique_inputs": 13,
+  "feature_manifest_sha256": "ae37250075850600f3357b95ccd03485aac2943a09e5ee97fa89d8d2820eb76a",
+  "config_sha256": "d84aeb57298fbee6cea2c532f3a05bcfbac72b75e906f36246e741d6fd5c48f1",
+  "predictions_sha256": "e1dc78d7a71e78633fd7ab376f3c1cfa1bd2129db4362c958bbc0cd667e96548"
+}

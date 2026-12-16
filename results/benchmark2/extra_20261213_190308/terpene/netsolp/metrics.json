@@ -1,0 +1,31 @@
+{
+  "dataset": "terpene",
+  "model": "netsolp",
+  "origin": "new_inference",
+  "table_sha256": "22fec4ce2c61a072a3eda0447dc88378a7a933591cb80cdc0756aa81a38bdc21",
+  "prediction_sha256": {
+    "predictions": "df9d5c8e56a3e0f4271b1d96538097cd63bf01c888f8865b794f9239e519c38e"
+  },
+  "prediction_endpoint": "solubility",
+  "prediction_unit": "unitless",
+  "evaluation_score": null,
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "coverage_only",
+      "label_status": "NO_NATIVE_EXPERIMENTAL_LABELS",
+      "n_raw_rows": 100556,
+      "n_predicted_rows": 100464,
+      "n_unique_sequences": 1081,
+      "n_unique_eligible": 1080,
+      "n_unique_predicted": 1080,
+      "row_coverage": 0.9990850869167429,
+      "sequence_coverage": 0.9990749306197965,
+      "ap": null,
+      "auroc": null,
+      "r2": null,
+      "mae": null,
+      "rmse": null
+    }
+  }
+}

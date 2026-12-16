@@ -1,0 +1,31 @@
+{
+  "dataset": "phosphatase",
+  "model": "netsolp",
+  "origin": "new_inference",
+  "table_sha256": "db4ef1185689320f466c118254665e7cd255a892d2c30608d80c4d912184a895",
+  "prediction_sha256": {
+    "predictions": "cb8f4a576c53644eb8097b066e51a02c34686594f868d1cd4123d0abf78c9f51"
+  },
+  "prediction_endpoint": "solubility",
+  "prediction_unit": "unitless",
+  "evaluation_score": null,
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "coverage_only",
+      "label_status": "NO_NATIVE_EXPERIMENTAL_LABELS",
+      "n_raw_rows": 26878,
+      "n_predicted_rows": 26878,
+      "n_unique_sequences": 178,
+      "n_unique_eligible": 178,
+      "n_unique_predicted": 178,
+      "row_coverage": 1.0,
+      "sequence_coverage": 1.0,
+      "ap": null,
+      "auroc": null,
+      "r2": null,
+      "mae": null,
+      "rmse": null
+    }
+  }
+}

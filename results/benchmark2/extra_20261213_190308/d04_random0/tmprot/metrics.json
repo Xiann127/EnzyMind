@@ -1,0 +1,31 @@
+{
+  "dataset": "d04_random0",
+  "model": "tmprot",
+  "origin": "new_inference",
+  "table_sha256": "7881e9078cca188cd37f3addbf74f5736cb48274355d2dcfbe951c107cd335a3",
+  "prediction_sha256": {
+    "predictions": "b7fbe035f940540bc4d4accc59b68b7e5961acb0931fd5c08f35c1de3d084110"
+  },
+  "prediction_endpoint": "tm",
+  "prediction_unit": "degC",
+  "evaluation_score": null,
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "coverage_only",
+      "label_status": "NO_NATIVE_EXPERIMENTAL_LABELS",
+      "n_raw_rows": 102640,
+      "n_predicted_rows": 101588,
+      "n_unique_sequences": 19650,
+      "n_unique_eligible": 19401,
+      "n_unique_predicted": 19401,
+      "row_coverage": 0.9897505845674202,
+      "sequence_coverage": 0.9873282442748091,
+      "ap": null,
+      "auroc": null,
+      "r2": null,
+      "mae": null,
+      "rmse": null
+    }
+  }
+}

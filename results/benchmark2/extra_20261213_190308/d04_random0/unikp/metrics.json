@@ -1,0 +1,37 @@
+{
+  "dataset": "d04_random0",
+  "model": "unikp",
+  "origin": "new_inference",
+  "table_sha256": "7881e9078cca188cd37f3addbf74f5736cb48274355d2dcfbe951c107cd335a3",
+  "prediction_sha256": {
+    "predictions": "b68a6130c786ef2c7599785f70555671ae8fea561061006def541d7600d85d0c"
+  },
+  "prediction_endpoint": "kcat",
+  "prediction_unit": "s^-1",
+  "evaluation_score": "log10(kcat in s^-1)",
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "kcat_proxy",
+      "unit": "unique_sequence_substrate",
+      "n_raw_rows": 102640,
+      "n_scored_rows": 100161,
+      "row_coverage": 0.9758476227591583,
+      "n_raw": 100139,
+      "n_scored": 100139,
+      "coverage": 1.0,
+      "n_positive": 9716,
+      "n_negative": 90423,
+      "prevalence": 0.09702513506226346,
+      "ap": 0.11683877527226653,
+      "auroc": 0.532030289372259,
+      "hit_at_1": 0.2062899786780384,
+      "hit_at_3": 0.576226012793177,
+      "hit_at_5": 0.7388059701492538,
+      "hit_at_10": 0.8800639658848614,
+      "ndcg_at_10": 0.5090371918477037,
+      "mixed_query_groups_scored": 3752,
+      "mixed_query_groups_raw": 3752
+    }
+  }
+}

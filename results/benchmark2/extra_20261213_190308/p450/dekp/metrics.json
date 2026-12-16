@@ -1,0 +1,37 @@
+{
+  "dataset": "p450",
+  "model": "dekp",
+  "origin": "new_inference",
+  "table_sha256": "dd516780485ff1c2be9255071189f459adec49bccfa795a49cd8ca6571cb672d",
+  "prediction_sha256": {
+    "predictions": "944616ea5891321a44d8cd18df9ee7ca06025a59049e293de1df87b98ee05b12"
+  },
+  "prediction_endpoint": "kcat",
+  "prediction_unit": "s^-1",
+  "evaluation_score": "log10(kcat in s^-1)",
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "kcat_proxy",
+      "unit": "unique_sequence_substrate",
+      "n_raw_rows": 93590,
+      "n_scored_rows": 1872,
+      "row_coverage": 0.02000213698044663,
+      "n_raw": 68058,
+      "n_scored": 1396,
+      "coverage": 0.020511916306679596,
+      "n_positive": 2,
+      "n_negative": 1394,
+      "prevalence": 0.0014326647564469914,
+      "ap": 0.0024395317049979203,
+      "auroc": 0.5649210903873745,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "hit_at_5": 0.5,
+      "hit_at_10": 1,
+      "ndcg_at_10": 0.3934418725907076,
+      "mixed_query_groups_scored": 2,
+      "mixed_query_groups_raw": 115
+    }
+  }
+}

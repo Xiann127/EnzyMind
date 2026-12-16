@@ -1,0 +1,5 @@
+model,assessment,unit,n_raw_rows,n_scored_rows,row_coverage,n_raw,n_scored,coverage,n_positive,n_negative,prevalence,ap,auroc,hit_at_1,hit_at_3,hit_at_5,hit_at_10,ndcg_at_10,mixed_query_groups_scored,mixed_query_groups_raw
+dlkcat,kcat_proxy,unique_sequence_substrate,15921,10,0.0006281012499214873,1984,10,0.005040322580645161,0,10,0.0,,,,,,,,0,35
+unikp,kcat_proxy,unique_sequence_substrate,15921,10,0.0006281012499214873,1984,10,0.005040322580645161,0,10,0.0,,,,,,,,0,35
+catpred,kcat_proxy,unique_sequence_substrate,15921,10,0.0006281012499214873,1984,10,0.005040322580645161,0,10,0.0,,,,,,,,0,35
+dekp,kcat_proxy,unique_sequence_substrate,15921,10,0.0006281012499214873,1984,10,0.005040322580645161,0,10,0.0,,,,,,,,0,35

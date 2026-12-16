@@ -1,0 +1,11 @@
+{
+    "benchmark": "BRENDA Random Fold 0",
+    "source_version": "Zenodo v6",
+    "checkpoint": "best-checkpoint-v2.ckpt",
+    "quality_mode": "structure_lmdb_candidates",
+    "n_samples": 43235,
+    "n_positive": 4095,
+    "n_negative": 39140,
+    "AUROC": 0.8027598152713125,
+    "AUPR": 0.36877658667643576
+}

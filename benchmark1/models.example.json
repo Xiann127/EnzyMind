@@ -1,0 +1,29 @@
+{
+  "prott5": "/path/to/prot_t5_xl_half_uniref50-enc",
+  "esm2": "/path/to/esm2_t33_650M_UR50D",
+  "huggingface_cache": "/path/to/huggingface-cache",
+  "torch_cache": "/path/to/torch-cache",
+  "threads": 4,
+  "enzymecage_feature_sets": {
+    "release": {
+      "rxn_fp": "/path/to/feature/reaction/drfp/rxn2fp.pkl",
+      "mol_conformation": "/path/to/feature/reaction/molecule_conformation",
+      "reaction_center": "/path/to/feature/reaction/reacting_center/reacting_center.pkl",
+      "protein_gvp_feat": "/path/to/feature/protein/gvp_feature/gvp_protein_feature.pt",
+      "esm_mean_feature": "/path/to/feature/protein/ESM-C_600M/protein_level/seq2feature.pkl",
+      "esm_node_feature": "/path/to/feature/protein/ESM-C_600M/pocket_node_feature/esm_node_feature.pt"
+    }
+  },
+  "ezspecificity_config": "/path/to/native-ezspecificity-config.yaml",
+  "ezspecificity_feature_sets": {
+    "release": "/path/to/ezspecificity/features"
+  },
+  "dekp_t5_feature_sets": {
+    "kcat": "/path/to/kcat/t5_by_sequence.pkl",
+    "km": "/path/to/km/t5_by_sequence.pkl"
+  },
+  "dekp_smiles_feature_sets": {
+    "kcat": "/path/to/kcat/trfm_by_smiles.pkl",
+    "km": "/path/to/km/trfm_by_smiles.pkl"
+  }
+}

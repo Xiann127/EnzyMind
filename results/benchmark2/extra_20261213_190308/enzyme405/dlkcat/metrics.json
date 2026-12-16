@@ -1,0 +1,37 @@
+{
+  "dataset": "enzyme405",
+  "model": "dlkcat",
+  "origin": "new_inference",
+  "table_sha256": "8113fc665a47c536a8d13433914cd5c5c987fde3ecb72ac880c5b821739d257a",
+  "prediction_sha256": {
+    "predictions": "24b1575db8505d0f075c0ebc5b98e7450197a2ded7a5790050568832964449ec"
+  },
+  "prediction_endpoint": "kcat",
+  "prediction_unit": "s^-1",
+  "evaluation_score": "log10(kcat in s^-1)",
+  "native_performance_available": false,
+  "metrics": {
+    "overall": {
+      "assessment": "kcat_proxy",
+      "unit": "unique_sequence_substrate",
+      "n_raw_rows": 15921,
+      "n_scored_rows": 2622,
+      "row_coverage": 0.16468814772941398,
+      "n_raw": 1984,
+      "n_scored": 1984,
+      "coverage": 1.0,
+      "n_positive": 88,
+      "n_negative": 1896,
+      "prevalence": 0.04435483870967742,
+      "ap": 0.1027834424046731,
+      "auroc": 0.582871835443038,
+      "hit_at_1": 0.11428571428571428,
+      "hit_at_3": 0.2571428571428571,
+      "hit_at_5": 0.34285714285714286,
+      "hit_at_10": 0.42857142857142855,
+      "ndcg_at_10": 0.18875032390570817,
+      "mixed_query_groups_scored": 35,
+      "mixed_query_groups_raw": 35
+    }
+  }
+}

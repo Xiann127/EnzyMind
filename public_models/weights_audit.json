@@ -1,0 +1,210 @@
+{
+  "ezhit": [
+    {
+      "path": "01_EzHit/weights/binarycls_best_val_seed40.pt",
+      "bytes": 21095215
+    },
+    {
+      "path": "01_EzHit/weights/binarycls_best_val_seed41.pt",
+      "bytes": 21095215
+    },
+    {
+      "path": "01_EzHit/weights/binarycls_best_val_seed42.pt",
+      "bytes": 21095215
+    },
+    {
+      "path": "01_EzHit/weights/binarycls_best_val_seed43.pt",
+      "bytes": 21095215
+    },
+    {
+      "path": "01_EzHit/weights/binarycls_best_val_seed44.pt",
+      "bytes": 21095215
+    }
+  ],
+  "enzymecage": [
+    {
+      "path": "02_EnzymeCAGE/source/EnzymeCAGE-HEAD/checkpoints/pretrain/seed_40/epoch_19.pth",
+      "bytes": 51337093,
+      "sha256": "80ff9be1f2f302f3ee444895687e0ab4187a6fad348df03a5c9814f06eb348ed"
+    },
+    {
+      "path": "02_EnzymeCAGE/source/EnzymeCAGE-HEAD/checkpoints/pretrain/seed_41/epoch_19.pth",
+      "bytes": 51337093,
+      "sha256": "4e6bb2224317b5d3536763fa1cdb55d24980c9d773334ddf634a30b6a02ebeba"
+    },
+    {
+      "path": "02_EnzymeCAGE/source/EnzymeCAGE-HEAD/checkpoints/pretrain/seed_42/epoch_19.pth",
+      "bytes": 51337093,
+      "sha256": "8ab2bb4bdbde2adff9949bf645daf4292cabe4095273b1022aadc7c292ef24c2"
+    },
+    {
+      "path": "02_EnzymeCAGE/source/EnzymeCAGE-HEAD/checkpoints/pretrain/seed_43/epoch_19.pth",
+      "bytes": 51337093,
+      "sha256": "43a3523dfdef6d7ce4114035f93804f58ebff92777d9e190783a18f476187b2a"
+    },
+    {
+      "path": "02_EnzymeCAGE/source/EnzymeCAGE-HEAD/checkpoints/pretrain/seed_44/epoch_19.pth",
+      "bytes": 51337093,
+      "sha256": "d118695430094c82655ca1b1991c93487b4cf38e92c1e28da272accb5de0630a"
+    }
+  ],
+  "ezspecificity": [
+    {
+      "path": "04_EZSpecificity/source/saved_model/model_v2/run_0/models/best-checkpoint.ckpt",
+      "bytes": 22260678,
+      "sha256": "8d06328e9cb9d16465f2ff27f1b930ce0f4c6f438e7a36b7087ed30a3eb7d22b"
+    }
+  ],
+  "dlkcat": [
+    {
+      "path": "05_DLKcat/source/DLKcat-HEAD/DeeplearningApproach/Results/output/all--radius2--ngram3--dim20--layer_gnn3--window11--layer_cnn3--layer_output3--lr1e-3--lr_decay0.5--decay_interval10--weight_decay1e-6--iteration50",
+      "bytes": 1040543
+    }
+  ],
+  "unikp": [
+    {
+      "path": "06_UniKP/weights/UniKP for kcat.pkl",
+      "bytes": 205501172
+    },
+    {
+      "path": "06_UniKP/weights/UniKP for Km.pkl",
+      "bytes": 147957236
+    },
+    {
+      "path": "06_UniKP/weights/UniKP for kcat_Km.pkl",
+      "bytes": 11476980
+    }
+  ],
+  "dekp": [
+    {
+      "path": "07_DEKP/experiments/kcat/runs/seed3407_bs256/best.pt",
+      "bytes": 12443756,
+      "sha256": "3ecf833b2352c018902ee3e68043bda706c1a13c59f6796839db0e0cf4626174"
+    },
+    {
+      "path": "07_DEKP/experiments/kcat/runs/seed3407_bs256/ET_latent.joblib",
+      "bytes": 147693457,
+      "sha256": "b8b9b4c84ddf4c681c2efd45faf446d3e5ea913c11d2c8628f0432c221773cd0"
+    },
+    {
+      "path": "07_DEKP/experiments/Km/runs/seed3407_bs256/best.pt",
+      "bytes": 12453868,
+      "sha256": "bc224d21ec8117472a69988a91fb7d56de8dc37e4aa2a7c52dfa7c354c81cc30"
+    },
+    {
+      "path": "07_DEKP/experiments/Km/runs/seed3407_bs256/ET_latent.joblib",
+      "bytes": 222847921,
+      "sha256": "59693a9eafe79ef8c9b92319fb3c3340d239c042e7a9e80adee0815da7f0923a"
+    }
+  ],
+  "catpred": [
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_0/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_1/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_2/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_3/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_4/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_5/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_6/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_7/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_8/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/kcat/seed0/fold_0/model_9/model.pt",
+      "bytes": 9975919
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_0/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_1/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_2/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_3/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_4/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_5/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_6/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_7/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_8/model.pt",
+      "bytes": 9975234
+    },
+    {
+      "path": "08_CatPred/training/data/pretrained/reproduce_checkpoints/km/seed0/seqemb36_attn6_esm_ens10/fold_0/model_9/model.pt",
+      "bytes": 9975234
+    }
+  ],
+  "tmprot": [
+    {
+      "path": "09_TmProt/source/TmProt-HEAD/tmprot-1.0/src/tmprot/model/adapter_model.safetensors",
+      "bytes": 7605796
+    }
+  ],
+  "netsolp": [
+    {
+      "path": "10_NetSolP/official_release/models/Solubility_ESM1b_0_quantized.onnx",
+      "bytes": 652774779
+    },
+    {
+      "path": "10_NetSolP/official_release/models/Solubility_ESM1b_1_quantized.onnx",
+      "bytes": 652774779
+    },
+    {
+      "path": "10_NetSolP/official_release/models/Solubility_ESM1b_2_quantized.onnx",
+      "bytes": 652774779
+    },
+    {
+      "path": "10_NetSolP/official_release/models/Solubility_ESM1b_3_quantized.onnx",
+      "bytes": 652774779
+    },
+    {
+      "path": "10_NetSolP/official_release/models/Solubility_ESM1b_4_quantized.onnx",
+      "bytes": 652774779
+    }
+  ]
+}
