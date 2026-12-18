@@ -65,11 +65,16 @@ def report():
                 None if macro else r.comparisons,'paired.csv')
     for r in pd.read_csv(OUT/'binary.csv').itertuples():
         ds = 'D04' if r.panel=='D04' else 'D02'
+        direct = (ds=='D02' and r.model in ('EzHit','EnzymeCAGE')) or (
+            ds=='D04' and r.model=='EZSpecificity')
         kind = 'Exploratory' if r.model in ['NetSolP','TmProt'] else 'Auxiliary'
+        if direct:
+            kind = 'NATIVE_BINARY'
         tag = '行' if r.unit=='row' else '对'
         value = f'AUROC {fmt(r.auroc)} / AP {fmt(r.ap)}' if pd.notna(r.auroc) else ('单一类别' if r.n else '无匹配')
         if r.scope=='all':
-            lines[r.model,ds].append(f'{r.panel} {value} ({r.n}/{r.total} {tag})')
+            prefix = '原生 ' if direct else ''
+            lines[r.model,ds].append(f'{prefix}{r.panel} {value} ({r.n}/{r.total} {tag})')
         for k in ['auroc','ap']:
             add(r.model,ds,'/'.join([r.panel,r.unit,r.scope]),kind,k,getattr(r,k),r.n,r.total,'binary.csv')
     for r in pd.read_csv(OUT/'retrieval.csv').itertuples():
@@ -106,7 +111,8 @@ def report():
             continue
         if r.dataset=='B03' and not r.task.endswith('context_dedup'):
             continue
-        if r.dataset=='B02':
+        if r.dataset=='B02' and r.model=='NetSolP':
+            lines[r.model,r.dataset][0] = '原生 · 部分标签 ' + lines[r.model,r.dataset][0]
             continue
         task = r.task.replace('native_','').replace('_context_dedup','').replace('tm_all_rows','Tm').replace('kcat_km','kcat/Km')
         name = 'Top1 SR' if r.metric=='top1_sr_mean' else '平均 R²' if r.metric=='R2_mean' else 'R²'
