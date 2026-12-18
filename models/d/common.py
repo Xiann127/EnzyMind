@@ -8,13 +8,13 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 ROOT = BASE.parents[1]
-DATA = Path(os.environ.get("BENCHMARK2_DATA", ROOT / "data")).resolve()
+DATA = Path(os.environ.get("BENCHMARK2_DATA", ROOT / "benchmark2/data")).resolve()
 UPLOAD = DATA / "dataset"
 D04 = DATA / "D04_ESIBank_BRENDA_benchmark_tables"
-MODELS = Path(os.environ.get("BENCHMARK2_MODELS", ROOT / "public_models")).resolve()
-ASSETS = Path(os.environ.get("BENCHMARK2_ASSETS", ROOT / "assets")).resolve()
-CACHE = Path(os.environ.get("BENCHMARK2_PRETRAINED", ROOT / "cache/pretrained")).resolve()
-ENVS = Path(os.environ.get("BENCHMARK2_ENVS", ROOT / "envs")).resolve()
+MODELS = Path(os.environ.get("BENCHMARK2_MODELS", os.environ.get("ENZYMIND_MODELS", ROOT / "public_models"))).resolve()
+ASSETS = Path(os.environ.get("BENCHMARK2_ASSETS", ROOT / "benchmark2/assets")).resolve()
+CACHE = Path(os.environ.get("BENCHMARK2_PRETRAINED", Path(os.environ.get("ENZYMIND_CACHE", ROOT / "cache")) / "pretrained")).resolve()
+ENVS = Path(os.environ.get("BENCHMARK2_ENVS", os.environ.get("ENZYMIND_ENVS", ROOT / "envs"))).resolve()
 EZHIT_FLAGS = ("--standardize_smiles", "--uncharge", "--filter_charged_single_atom",
                "--drfp_failure_mode", "strict")
 CAGE = MODELS / "02_EnzymeCAGE/source/EnzymeCAGE-HEAD"

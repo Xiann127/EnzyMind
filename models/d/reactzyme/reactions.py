@@ -5,6 +5,9 @@ from functools import lru_cache
 from pathlib import Path
 from rdkit import Chem,RDLogger
 from data import BASE,WORK,rows,table
+import sys
+sys.path.insert(0,str(BASE))
+from common import UPLOAD
 
 @lru_cache(maxsize=None)
 def molecule(smiles):
@@ -23,7 +26,7 @@ def main():
     targets={r["query"]:identity(r["substrate"]+">>"+r["product"]) for r in rows(WORK/"reactions.csv")}
     needed=set(targets.values())-{None}
     representations=defaultdict(set)
-    source=BASE.parents[1]/"data/dataset/RHEA/2025-02-05/rhea_rxn2uids.csv"
+    source=UPLOAD/"RHEA/2025-02-05/rhea_rxn2uids.csv"
     seen=set()
     for row in rows(source):
         item=row["SMILES"],row["CANO_RXN_SMILES"]

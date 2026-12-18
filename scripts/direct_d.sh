@@ -4,15 +4,15 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 export CUDA_DEVICE_ORDER=PCI_BUS_ID
 
-run_id=${BENCHMARK2_RUN_ID:-extra_20261213_190308}
+run_id=${BENCHMARK2_RUN_ID:-rerun}
 gpu0=${BENCHMARK2_GPU0:-0}
 gpu1=${BENCHMARK2_GPU1:-1}
 datasets=(phosphatase enzyme405 p450 terpene d04_random0)
-results="benchmark2/results/$run_id"
+results="models/d/results/$run_id"
 models=(dlkcat unikp dekp catpred tmprot netsolp)
 gpu0_models=(dlkcat dekp)
 gpu1_models=(unikp catpred tmprot)
-if [[ ${BENCHMARK2_ALL_MODELS:-0} == 1 ]]; then
+if [[ ${BENCHMARK2_ALL_MODELS:-1} == 1 ]]; then
     models+=(ezhit enzymecage ezspecificity)
     gpu0_models=(ezhit enzymecage "${gpu0_models[@]}")
     gpu1_models=(ezspecificity "${gpu1_models[@]}")
@@ -48,7 +48,7 @@ if [[ ${1:-} == --plan ]]; then
     exit 0
 fi
 if (( $# )); then
-    echo "Usage: bash benchmark2/run_extra_all.sh [--plan]" >&2
+    echo "Usage: bash scripts/direct_d.sh [--plan]" >&2
     exit 2
 fi
 
@@ -71,10 +71,10 @@ run_task() {
             echo "Existing incomplete task directory: $results/$dataset/$model" >&2
             return 1 ;;
         pending)
-            CUDA_VISIBLE_DEVICES="$gpu" python -B benchmark2/infer.py \
+            CUDA_VISIBLE_DEVICES="$gpu" python -B models/d/infer.py \
                 "$model" "$dataset" --run-id "$run_id" || return 1 ;;
     esac
-    python -B benchmark2/evaluate.py --model "$model" --dataset "$dataset" --run-id "$run_id"
+    python -B models/d/evaluate.py --model "$model" --dataset "$dataset" --run-id "$run_id"
 }
 
 run_queue() {
@@ -111,7 +111,7 @@ for dataset in "${datasets[@]}"; do
         fi
     done
     if [[ ${#compatible[@]} -ge 2 ]]; then
-        python -B benchmark2/evaluate.py --dataset "$dataset" --run-id "$run_id" \
+        python -B models/d/evaluate.py --dataset "$dataset" --run-id "$run_id" \
             --compare "${compatible[@]}" || failed=1
     fi
     ready=()
@@ -120,12 +120,12 @@ for dataset in "${datasets[@]}"; do
             ready+=("$model")
         fi
         if [[ "$model" == catpred && ${#ready[@]} -ge 2 ]]; then
-            python -B benchmark2/evaluate.py --dataset "$dataset" --run-id "$run_id" \
+            python -B models/d/evaluate.py --dataset "$dataset" --run-id "$run_id" \
                 --compare "${ready[@]}" || failed=1
         fi
     done
     if [[ ${#ready[@]} -ge 2 && ${ready[-1]} == dekp ]]; then
-        python -B benchmark2/evaluate.py --dataset "$dataset" --run-id "$run_id" \
+        python -B models/d/evaluate.py --dataset "$dataset" --run-id "$run_id" \
             --compare "${ready[@]}" || failed=1
     fi
 done

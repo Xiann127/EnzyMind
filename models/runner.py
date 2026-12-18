@@ -13,13 +13,17 @@ from settings import CACHE_DIR, MODELS_DIR, ENVS_DIR
 def main(model):
     parser = argparse.ArgumentParser(description=f'{model} model entry point')
     parser.add_argument('--dry-run', action='store_true', help='Print the command without executing it')
-    parser.add_argument('protocol', choices=['ab','d','prepared'])
+    parser.add_argument('protocol', choices=['ab','d','prepared','author'])
     parser.add_argument('options', nargs=argparse.REMAINDER)
     args = parser.parse_args()
     options = args.options
     python = ENVS_DIR/model/'bin/python'
     if args.protocol == 'ab':
         command = [python, ROOT/'ab'/f'{model}.py']
+    elif args.protocol == 'author':
+        if any(arg.split('=')[0] in {'--model','--models'} for arg in options):
+            parser.error('The entry point supplies the model and model root.')
+        command = [python, '-m', 'models.ab.author', 'infer', '--model', model, '--models', MODELS_DIR]
     elif args.protocol == 'd':
         command = [sys.executable, ROOT/'d/infer.py', model]
     elif model == 'ezspecificity':

@@ -13,3 +13,7 @@ __pycache__/
 /cache/
 /models/d/results/
 *.log
+/benchmark2/assets/
+/benchmark2/results/
+*.local.json
+/features.local/

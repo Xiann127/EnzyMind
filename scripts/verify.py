@@ -16,10 +16,11 @@ for line in (root/'SHA256SUMS').read_text().splitlines():
     checksum,path=line.split('  ',1)
     if hashlib.sha256((root/path).read_bytes()).hexdigest()!=checksum:
         raise ValueError(path)
-for path in root.rglob('*.py'):
-    compile(path.read_text(),str(path),'exec')
+for directory in ('models','evaluation','scripts'):
+    for path in (root/directory).rglob('*.py'):
+        compile(path.read_text(),str(path),'exec')
 for model in MODELS:
-    for mode in ['ab','d','prepared']:
+    for mode in ['ab','d','prepared','author']:
         subprocess.run([sys.executable,root/'models'/f'{model.lower()}.py','--dry-run',mode],
                        stdout=subprocess.DEVNULL,check=True)
 with tempfile.TemporaryDirectory() as temp:

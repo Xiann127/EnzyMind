@@ -1,6 +1,4 @@
 dataset,model,previous,added,current
-A08,EnzymeCAGE,0,2771,2771
-A11,EZSpecificity,0,394,394
-A13,EnzymeCAGE,4371,20680,25051
-A13,EZSpecificity,0,3171,3171
-A13,DEKP,3243,14053,17296
+A01,EZSpecificity,0,3570,3570
+A05,EZSpecificity,0,146,146
+A06,EZSpecificity,0,42,42
