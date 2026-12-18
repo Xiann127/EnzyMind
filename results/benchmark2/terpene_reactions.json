@@ -1,0 +1,19 @@
+{
+  "n_raw": 99452,
+  "n_scored": 2494,
+  "coverage": 0.02507742428508225,
+  "n_positive": 2,
+  "n_negative": 2492,
+  "prevalence": 0.0008019246190858059,
+  "ap": 0.0010000229775509327,
+  "auroc": 0.40770465489566615,
+  "hit_at_1": 0,
+  "hit_at_3": 0,
+  "hit_at_5": 0,
+  "hit_at_10": 0,
+  "ndcg_at_10": 0.0,
+  "mixed_query_groups_scored": 2,
+  "mixed_query_groups_raw": 92,
+  "endpoint": "unique enzyme and complete reaction; log kcat is a substrate-only proxy",
+  "raw_rows": 100556
+}

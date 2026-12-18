@@ -1,0 +1,5 @@
+scikit-learn==1.5.2
+pandas==2.2.2
+numpy==1.25.1
+scipy==1.15.2
+openpyxl==3.1.5

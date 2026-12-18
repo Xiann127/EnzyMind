@@ -1,0 +1,4 @@
+model,dataset_id,eval_category,task,raw_records,inferable_records,predicted_ok,scored_records,coverage_of_inferable_pct,n_samples,R2,PCC,RMSE,MAE,note
+DLKcat,A00,NATIVE_REGRESSION,native_kcat_diagnostic,4,4,4,4,100.0,4,-0.7659192019849526,-0.5101200877118511,1.1620814083123472,1.0270026280661966,Native kcat; log10 scale; reproduction metric functions
+DLKcat,B03,NATIVE_REGRESSION,native_kcat,198,171,171,158,100.0,158,-0.3130757776631301,-0.006541046974293068,1.5303445387240766,1.2915068130776608,Native kcat; log10 scale; reproduction metric functions
+DLKcat,B03,NATIVE_REGRESSION,native_kcat_context_dedup,198,171,171,54,100.0,54,-0.5251881185273994,-0.1392185768046358,1.2966611228535732,0.9784994280793662,Supplementary source-context dedup; coverage counts remain raw-record level

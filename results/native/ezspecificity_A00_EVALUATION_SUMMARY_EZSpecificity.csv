@@ -1,0 +1,196 @@
+model,dataset_id,task,endpoint,eval_category,raw_records,inferable_records,predicted_ok,scored_records,coverage_of_inferable_pct,coverage_of_raw_pct,checkpoint_id,AUROC,AUPR,spearman,n_positive,n_negative,note,n_unique_scored_pairs
+EZSpecificity,A00,native_kcat_diagnostic,kcat,NATIVE_REGRESSION,4,4,4,0,100.0,100.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,A00,binary_activity,kcat,PROXY_BINARY,25,25,25,25,100.0,100.0,Zenodo17981381/best-checkpoint.ckpt,0.5714285714285714,0.5886371251414877,,11.0,14.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",25
+EZSpecificity,A01,binary_activity,kcat,PROXY_BINARY,14112,14016,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A01,continuous_specific_activity,kcat,PROXY_CONTINUOUS,14112,14016,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A02,binary_A650_gt_0.2,kcat,PROXY_BINARY,36406,36406,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A02,continuous_A650,kcat,PROXY_CONTINUOUS,36406,36406,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A03,binary_activity,kcat,PROXY_BINARY,450,450,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A03,continuous_activity,kcat,PROXY_CONTINUOUS,450,450,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A04,binary_conversion_gt0,kcat,PROXY_BINARY,797,797,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A04,continuous_conversion,kcat,PROXY_CONTINUOUS,797,797,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A05,binary_measured_only,kcat,PROXY_BINARY,522,518,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A05,continuous_measured_only,kcat,PROXY_CONTINUOUS,522,518,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A06,binary_measured_only,kcat,PROXY_BINARY,139,12,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A06,continuous_measured_only,kcat,PROXY_CONTINUOUS,139,12,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A07,binary_measured_excl_SC,kcat,PROXY_BINARY,499,499,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A07,continuous_log_slope_excl_SC,kcat,PROXY_CONTINUOUS,499,499,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A08,binary_activity,kcat,PROXY_BINARY,2771,2771,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A09,binary_med_high_vs_low,kcat,PROXY_BINARY,667,667,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A09,ordinal_1_to_3,kcat,PROXY_CONTINUOUS,667,667,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A10,binary_med_high_vs_low,kcat,PROXY_BINARY,4347,4297,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A10,ordinal_1_to_3,kcat,PROXY_CONTINUOUS,4347,4297,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A11,binary_specificity,kcat,PROXY_BINARY,652,652,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A14,binary_test,kcat,PROXY_BINARY,3105,3098,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A14,binary_train,kcat,PROXY_BINARY,12403,12383,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,0.0,0.0,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A15,reactivity_CYP2J2,kcat,PROXY_CONTINUOUS,1223,1223,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,A15,reactivity_CYP3A4,kcat,PROXY_CONTINUOUS,1223,1223,0,0,0.0,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,"V4 experimental activity proxy; AUROC/AP for binary, Spearman for continuous; not kinetic prediction",0
+EZSpecificity,B01,proxy_pNP-acetate,kcat,PROXY_CONTINUOUS,2123,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B01,proxy_pNP-butyrate,kcat,PROXY_CONTINUOUS,2123,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B01,proxy_pNP-octanoate,kcat,PROXY_CONTINUOUS,2123,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B03,native_kcat,kcat,NATIVE_REGRESSION,198,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B03,native_kcat_km,kcat_km,NATIVE_REGRESSION,136,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B03,native_km,km,NATIVE_REGRESSION,265,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-a,kcat,PROXY_CONTINUOUS,492,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-b,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-c,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-d,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-e,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-f,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-g,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-h,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,ParLQ-i,kcat,PROXY_CONTINUOUS,94,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_4-bromo,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_4-cyano,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_5-bromo,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_5-chloro,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_5-cyano,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_5-iodo,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_6-chloro,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_7-bromo,kcat,PROXY_CONTINUOUS,68,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_7-iodo,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,PfTrpB_7-methyl,kcat,PROXY_CONTINUOUS,241,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,Rma-CB,kcat,PROXY_CONTINUOUS,162,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,Rma-CSi,kcat,PROXY_CONTINUOUS,162,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_0,kcat,PROXY_CONTINUOUS,32,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_1,kcat,PROXY_CONTINUOUS,96,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_10,kcat,PROXY_CONTINUOUS,14,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_11,kcat,PROXY_CONTINUOUS,79,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_12,kcat,PROXY_CONTINUOUS,54,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_13,kcat,PROXY_CONTINUOUS,31,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_14,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_15,kcat,PROXY_CONTINUOUS,28,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_16,kcat,PROXY_CONTINUOUS,56,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_17,kcat,PROXY_CONTINUOUS,29,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_18,kcat,PROXY_CONTINUOUS,11,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_19,kcat,PROXY_CONTINUOUS,35,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_2,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_20,kcat,PROXY_CONTINUOUS,41,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_201,kcat,PROXY_CONTINUOUS,376,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_202,kcat,PROXY_CONTINUOUS,472,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_21,kcat,PROXY_CONTINUOUS,13,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_22,kcat,PROXY_CONTINUOUS,12,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_23,kcat,PROXY_CONTINUOUS,17,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_24,kcat,PROXY_CONTINUOUS,19,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_25,kcat,PROXY_CONTINUOUS,50,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_26,kcat,PROXY_CONTINUOUS,20,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_27,kcat,PROXY_CONTINUOUS,37,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_28,kcat,PROXY_CONTINUOUS,27,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_29,kcat,PROXY_CONTINUOUS,27,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_3,kcat,PROXY_CONTINUOUS,20,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_30,kcat,PROXY_CONTINUOUS,26,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_31,kcat,PROXY_CONTINUOUS,180,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_32,kcat,PROXY_CONTINUOUS,19,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_33,kcat,PROXY_CONTINUOUS,38,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_34,kcat,PROXY_CONTINUOUS,21,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_35,kcat,PROXY_CONTINUOUS,84,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_36,kcat,PROXY_CONTINUOUS,397,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_37,kcat,PROXY_CONTINUOUS,397,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_4,kcat,PROXY_CONTINUOUS,28,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_5,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_6,kcat,PROXY_CONTINUOUS,31,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_7,kcat,PROXY_CONTINUOUS,13,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_8,kcat,PROXY_CONTINUOUS,37,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_9,kcat,PROXY_CONTINUOUS,22,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM0,kcat,PROXY_CONTINUOUS,4,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM1,kcat,PROXY_CONTINUOUS,10,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM10,kcat,PROXY_CONTINUOUS,10,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM100,kcat,PROXY_CONTINUOUS,13,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM101,kcat,PROXY_CONTINUOUS,29,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM102,kcat,PROXY_CONTINUOUS,20,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM103,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM104,kcat,PROXY_CONTINUOUS,24,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM11,kcat,PROXY_CONTINUOUS,12,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM12,kcat,PROXY_CONTINUOUS,28,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM13,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM14,kcat,PROXY_CONTINUOUS,1,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM15,kcat,PROXY_CONTINUOUS,40,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM16,kcat,PROXY_CONTINUOUS,25,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM17,kcat,PROXY_CONTINUOUS,15,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM18,kcat,PROXY_CONTINUOUS,8,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM19,kcat,PROXY_CONTINUOUS,22,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM2,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM20,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM21,kcat,PROXY_CONTINUOUS,30,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM22,kcat,PROXY_CONTINUOUS,16,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM23,kcat,PROXY_CONTINUOUS,29,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM24,kcat,PROXY_CONTINUOUS,1,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM25,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM26,kcat,PROXY_CONTINUOUS,30,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM27,kcat,PROXY_CONTINUOUS,33,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM28,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM29,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM3,kcat,PROXY_CONTINUOUS,53,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM30,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM31,kcat,PROXY_CONTINUOUS,16,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM32,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM33,kcat,PROXY_CONTINUOUS,6,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM34,kcat,PROXY_CONTINUOUS,8,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM35,kcat,PROXY_CONTINUOUS,11,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM36,kcat,PROXY_CONTINUOUS,6,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM37,kcat,PROXY_CONTINUOUS,8,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM38,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM39,kcat,PROXY_CONTINUOUS,29,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM4,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM40,kcat,PROXY_CONTINUOUS,6,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM41,kcat,PROXY_CONTINUOUS,10,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM42,kcat,PROXY_CONTINUOUS,21,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM43,kcat,PROXY_CONTINUOUS,21,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM44,kcat,PROXY_CONTINUOUS,30,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM45,kcat,PROXY_CONTINUOUS,17,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM46,kcat,PROXY_CONTINUOUS,30,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM47,kcat,PROXY_CONTINUOUS,31,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM48,kcat,PROXY_CONTINUOUS,12,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM49,kcat,PROXY_CONTINUOUS,15,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM5,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM50,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM51,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM52,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM53,kcat,PROXY_CONTINUOUS,17,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM54,kcat,PROXY_CONTINUOUS,15,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM55,kcat,PROXY_CONTINUOUS,34,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM56,kcat,PROXY_CONTINUOUS,1,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM57,kcat,PROXY_CONTINUOUS,8,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM58,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM59,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM6,kcat,PROXY_CONTINUOUS,57,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM60,kcat,PROXY_CONTINUOUS,23,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM61,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM62,kcat,PROXY_CONTINUOUS,62,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM63,kcat,PROXY_CONTINUOUS,4,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM64,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM65,kcat,PROXY_CONTINUOUS,9,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM66,kcat,PROXY_CONTINUOUS,16,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM68,kcat,PROXY_CONTINUOUS,6,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM69,kcat,PROXY_CONTINUOUS,2,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM7,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM70,kcat,PROXY_CONTINUOUS,2,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM71,kcat,PROXY_CONTINUOUS,8,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM72,kcat,PROXY_CONTINUOUS,10,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM73,kcat,PROXY_CONTINUOUS,16,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM74,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM75,kcat,PROXY_CONTINUOUS,15,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM76,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM77,kcat,PROXY_CONTINUOUS,1,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM79,kcat,PROXY_CONTINUOUS,7,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM8,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM80,kcat,PROXY_CONTINUOUS,17,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM81,kcat,PROXY_CONTINUOUS,14,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM83,kcat,PROXY_CONTINUOUS,29,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM84,kcat,PROXY_CONTINUOUS,21,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM85,kcat,PROXY_CONTINUOUS,11,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM86,kcat,PROXY_CONTINUOUS,12,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM87,kcat,PROXY_CONTINUOUS,56,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM88,kcat,PROXY_CONTINUOUS,3,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM89,kcat,PROXY_CONTINUOUS,22,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM9,kcat,PROXY_CONTINUOUS,53,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM90,kcat,PROXY_CONTINUOUS,8,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM91,kcat,PROXY_CONTINUOUS,29,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM92,kcat,PROXY_CONTINUOUS,19,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM93,kcat,PROXY_CONTINUOUS,21,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM94,kcat,PROXY_CONTINUOUS,18,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM95,kcat,PROXY_CONTINUOUS,5,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM96,kcat,PROXY_CONTINUOUS,6,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM97,kcat,PROXY_CONTINUOUS,20,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM98,kcat,PROXY_CONTINUOUS,59,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0
+EZSpecificity,B04,exp_LLM99,kcat,PROXY_CONTINUOUS,15,0,0,0,,0.0,Zenodo17981381/best-checkpoint.ckpt,,,,,,Unsupported or disabled,0

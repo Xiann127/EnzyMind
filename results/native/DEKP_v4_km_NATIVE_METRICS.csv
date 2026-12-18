@@ -1,0 +1,3 @@
+model,dataset_id,eval_category,endpoint,task,raw_records,inferable_records,predicted_ok,scored_records,coverage_of_inferable_pct,checkpoint_id,n_samples,R2,PCC,RMSE,MAE,note
+DEKP,B03,NATIVE_REGRESSION,km,native_km,265,241,203,193,84.23236514522821,DEKP/custom/Km/seed3407_bs256/best+ET_latent,193,-0.23851526303191006,0.32422811928944023,1.1654449768904434,0.9390269124169146,Reproduced train_dekp.py metrics(); log10 scale
+DEKP,B03,NATIVE_REGRESSION,km,native_km_context_dedup,265,241,203,54,84.23236514522821,DEKP/custom/Km/seed3407_bs256/best+ET_latent,54,0.09885001493754586,0.5252380319681045,0.8697419655816631,0.6415928764403022,Supplementary source-context dedup; coverage counts remain raw-record level
